@@ -6,17 +6,25 @@
 
 The unique auto increment message identifier.
 
+status: **done**.
+
 ### channel_id
 
 The message's channel id. It's a foreign key.
+
+status: **done**.
 
 ### label
 
 The message label. It's some user text without software meaning.
 
+status: **done**.
+
 ### priority
 
 The message's priority permit to play a prioritized message and abort the current playing message.
+
+status: **done**.
 
 ### priority_action
 
@@ -30,46 +38,74 @@ possibles values:
 default value:
 + pause
 
+status: **todo**.
+
 ### play_loop
 
 If no other message the current one can infinite plays.
+
+status: **todo**.
 
 ### play_at_time
 
 The message will be played at this time, if there is not a prioritized message.
 
+status: **done**.
+
 ### play_duration
 
 If the message does not contains a timed content, like video, the play_duration field indicate how long to play the message, like a web page.
+
+status: **done**.
 
 ### content_type
 
 The message content type (the media type to play).
 
+status: **see "content"**.
+
 ### content
 
 The data for content_type.
+
+status:
++ video : **done**
++ application/url : **running**
+ + content.url: **done**
+ + content.style: **todo**
 
 ### status_got
 
 At the time the client start processing the message it say to server that it got the message. The message won't be sent any more to the client.
 
+status: **done**.
+
 ### status_done
 
 When the client finished playing a message it informs the server that it has done.
+
+status: **done**.
 
 ### status_aborted
 
 Like status_done but to tell that the message play was aborted, because of a prioritized message or something else.
 
+status: **done**.
+
 ### created_at
 
 ORM managed field to memorize the message created date & time. Eloquent timestamps().
+
+status: **done**.
 
 ### updated_at
 
 ORM managed field to memorize the message last updated date & time. Eloquent timestamps().
 
+status: **done**.
+
 ### deleted_at
 
 ORM managed field to memorize the message deleted date & time. Eloquent softDeletes().
+
+status: **done**.
