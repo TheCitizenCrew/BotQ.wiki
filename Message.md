@@ -69,7 +69,14 @@ status: **see "content"**.
 The data for content_type.
 
 status:
-+ video : **done**
++ video: **done**
+ + video/mp4: **done**
+ + video/ogg: **done**
+ + video/webm: **done**
+ + video/flv: **todo**
+ + video/youtube: **todo**
+ + video/vimeo: **todo**
+ + video/dailymotion: **todo**
 + application/url : **running**
  + content.url: **done**
  + content.style: **todo**
