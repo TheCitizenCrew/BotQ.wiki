@@ -77,9 +77,11 @@ status:
  + video/youtube: **todo**
  + video/vimeo: **todo**
  + video/dailymotion: **todo**
-+ application/url : **running**
++ application/url: **running**
  + content.url: **done**
  + content.style: **todo**
++ application/tts: **todo**
+ + android tts server: **todo**
 
 ### status_got
 
