@@ -77,15 +77,15 @@ dev_status:
  + video/youtube: **todo**
  + video/vimeo: **todo**
  + video/dailymotion: **todo**
-+ application/url: **running**
++ application/url: **done**
  + content.url: **done**
- + content.style: **todo**
+ + content.css: **done**
 + application/tts: **done**
  + content.text: **done**
  + android tts server: **done** => look at <https://github.com/Cyrille37/AndGWS>
 + text/plain: **running**
  + content.text: **done**
- + content.style: **todo**
+ + content.css: **done**
 
 ### status_got
 
