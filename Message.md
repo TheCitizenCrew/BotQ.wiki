@@ -42,9 +42,10 @@ dev_status: **todo**.
 
 ### play_loop
 
-If no other message the current one can infinite plays.
+If no other message the current one can infinite play.
 
-dev_status: **todo**.
+dev_status by content_type:
++ text/plain : **done**
 
 ### play_at_time
 
