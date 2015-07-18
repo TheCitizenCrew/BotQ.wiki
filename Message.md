@@ -83,7 +83,7 @@ dev_status:
 + application/tts: **done**
  + content.text: **done**
  + android tts server: **done** => look at <https://github.com/Cyrille37/AndGWS>
-+ text/plain: **running**
++ text/plain: **done**
  + content.text: **done**
  + content.css: **done**
 
