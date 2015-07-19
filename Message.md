@@ -46,6 +46,7 @@ If no other message the current one can infinite play.
 
 dev_status by content_type:
 + text/plain : **done**
++ application_url : **done**
 
 ### play_at_time
 
