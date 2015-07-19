@@ -90,7 +90,7 @@ dev_status:
  + content.css: **done**
 + application/service: **running**
  + content.command:
-  + resetChannel: **done**
+   + resetChannel: **done**
 
 ### status_got
 
