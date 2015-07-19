@@ -88,6 +88,9 @@ dev_status:
 + text/plain: **done**
  + content.text: **done**
  + content.css: **done**
++ application/service: **running**
+ + content.command:
+  + resetChannel: **done**
 
 ### status_got
 
